@@ -22,10 +22,24 @@
 .event.redesigned.haldi .event-copy{top:16%;left:17%;right:17%;text-shadow:0 1px 12px rgba(251,243,224,.95),0 0 3px rgba(251,243,224,.98)}
 
 .event.redesigned.sangeet{background-color:#0e1730;color:#fff0ce}
-.event.redesigned.sangeet .event-copy{top:19.5%;left:12%;right:12%;text-shadow:0 2px 12px rgba(7,12,28,.9)}
+.event.redesigned.sangeet .event-copy{top:18.5%;left:10%;right:10%;text-shadow:0 2px 12px rgba(7,12,28,.95)}
+.event.redesigned.sangeet h3{font-size:8cqw;margin-bottom:1cqw}
+.event.redesigned.sangeet .event-date{font-size:2.35cqw;margin-bottom:1.2cqw}
+.event.redesigned.sangeet .event-program{margin:.8cqw 0}
+.event.redesigned.sangeet .event-program>div{margin-bottom:.6cqw}
+.event.redesigned.sangeet .event-program dt{font-size:3.5cqw}
+.event.redesigned.sangeet .event-program dd{font-size:3.9cqw}
+.event.redesigned.sangeet .event-venue{font-size:3.6cqw;margin-top:.8cqw}
 
 .event.redesigned.mehandi{color:#5c161c}
-.event.redesigned.mehandi .event-copy{top:9.5%;left:14%;right:14%;text-shadow:0 1px 10px rgba(251,242,223,.94)}
+.event.redesigned.mehandi .event-copy{top:8.5%;left:14%;right:14%;text-shadow:0 1px 10px rgba(253,235,238,.95)}
+.event.redesigned.mehandi h3{font-size:8.4cqw;margin-bottom:1cqw}
+.event.redesigned.mehandi .event-date{font-size:2.35cqw;margin-bottom:1.2cqw}
+.event.redesigned.mehandi .event-program{margin:.8cqw 0}
+.event.redesigned.mehandi .event-program>div{margin-bottom:.6cqw}
+.event.redesigned.mehandi .event-program dt{font-size:3.5cqw}
+.event.redesigned.mehandi .event-program dd{font-size:3.9cqw}
+.event.redesigned.mehandi .event-venue{font-size:3.6cqw;margin-top:.8cqw}
 
 .event.redesigned.chaak{color:#4b1318}
 .event.redesigned.chaak .event-copy{top:9.5%;left:10%;right:10%;text-shadow:0 1px 14px rgba(235,244,255,.96),0 0 4px rgba(255,255,255,.92)}
