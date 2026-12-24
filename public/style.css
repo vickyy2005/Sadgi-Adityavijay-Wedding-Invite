@@ -279,18 +279,24 @@ footer h2{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-styl
 .host-divider{font-size:16px;color:#b88a3e}
 @media(max-width:650px){.hosts{padding:45px 18px 36px}.hosts-card{flex-direction:column;gap:18px;padding:28px 22px}.host-name{font-size:22px}}
 
-/* Royal maroon & gold split-flap countdown clock with even lining numerals. */
-.countdown h2{color:#5e171e}
-.countdown>.eyebrow{color:#7a2329}
-.countdown>p{color:#5e171e;font-weight:500}
-.clock-shell{max-width:980px;margin:92px auto 64px;padding:64px 48px 56px;border-radius:24px;border:1.5px solid #6b1b22;background:radial-gradient(ellipse at center,#fdf7e9 0%,#f4e3c2 68%,#e9cfa0 100%);box-shadow:0 22px 54px rgba(72,16,22,.2),inset 0 0 32px rgba(180,134,58,.16)}
-.clock-shell:before{inset:8px;border:1px solid #c99e52;border-radius:17px}
-.clock-shell:after{inset:13px;border:1px dashed #c99e5266;border-radius:13px}
-.clock-digits{gap:7px}
-.clock .clock-label{color:#6b1b22;font-weight:600;letter-spacing:2.6px;margin-top:20px}
-.flip-digit{border-radius:12px;background:#2f090e;border:1.5px solid #d4aa5a;box-shadow:0 4px 0 #3f0c13,0 6px 0 #c99e52,0 14px 26px rgba(42,8,12,.34)}
-.flip-digit:before,.flip-digit:after{width:6px;height:18px;top:calc(50% - 9px);background:linear-gradient(90deg,#8b5f24,#f2cf82,#8b5f24);border-color:#684316}
-.top-static,.top-moving{background:linear-gradient(180deg,#7c1c26 0%,#5c121b 100%);border-bottom:1px solid #2b070c;box-shadow:inset 0 2px 4px rgba(255,224,160,.2)}
-.bottom-static,.bottom-moving{background:linear-gradient(180deg,#67151e 0%,#4b0d14 100%);border-top:1px solid rgba(226,186,112,.38)}
-.flip-leaf b{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-variant-numeric:lining-nums tabular-nums;font-size:calc(var(--digit-font) * .76);line-height:calc(var(--digit-h) * .93);letter-spacing:0;color:#fce9c2;text-shadow:0 2px 4px rgba(26,4,7,.75)}
-@media(max-width:600px){.clock-shell{padding:46px 14px 40px;border-radius:18px;margin:72px auto 48px}.clock-shell:before{inset:6px;border-radius:12px}.clock-shell:after{inset:10px;border-radius:9px}.clock-digits{gap:4px}.flip-digit{border-radius:8px;box-shadow:0 3px 0 #3f0c13,0 4px 0 #c99e52,0 8px 14px rgba(42,8,12,.3)}}
+/* Royal Rajasthani Jharokha-arch countdown in a single horizontal line. */
+.countdown{padding:80px 4% 88px}
+.countdown>.eyebrow{color:#7a2329;letter-spacing:2.8px}
+.countdown h2{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;letter-spacing:-.01em;line-height:1.15;font-size:clamp(36px,4.4vw,56px);color:#5e171e}
+.countdown>p{color:#5e171e;font-weight:500;margin-top:12px}
+.clock-shell{max-width:960px;margin:48px auto 30px;padding:68px 20px 64px;border:0;border-radius:0;background:transparent;box-shadow:none}
+.clock-shell:before,.clock-shell:after{display:none;content:none}
+.clock-floral{width:min(600px,88%);height:80px}
+.floral-top{top:-14px}.floral-bottom{top:auto;bottom:-14px}
+.clock{flex-wrap:nowrap;align-items:center;justify-content:center;gap:36px;margin:0 auto;--digit-w:44px;--digit-h:76px;--digit-font:60px}
+.clock-unit{position:relative;flex:0 1 154px;min-width:0;padding:22px 18px 14px;border-radius:78px 78px 14px 14px;background:#5c111a;border:1.5px solid #d4aa5a;outline:1px solid rgba(212,170,90,.38);outline-offset:-6px;box-shadow:0 16px 34px rgba(68,13,18,.26)}
+.clock-unit:not(:last-child):after{content:'✦';position:absolute;right:-25px;top:50%;transform:translateY(-50%);font-size:13px;color:#b88735;text-shadow:0 1px 0 rgba(255,245,220,.7);pointer-events:none}
+.clock-digits{gap:2px}
+.flip-digit{width:var(--digit-w);height:var(--digit-h);border:0;border-radius:0;background:transparent;box-shadow:none}
+.flip-digit:before,.flip-digit:after{display:none;content:none}
+.flip-leaf,.top-static,.top-moving,.bottom-static,.bottom-moving{background:#5c111a;border:0;border-radius:0;box-shadow:none}
+.flip-leaf b{height:var(--digit-h);font-family:'Playfair Display',Georgia,serif;font-weight:600;font-variant-numeric:lining-nums tabular-nums;font-size:var(--digit-font);line-height:var(--digit-h);letter-spacing:0;color:#fae7be;text-shadow:0 2px 6px rgba(24,3,6,.55)}
+.clock .clock-label{font-family:'DM Sans',sans-serif;font-size:9px;font-weight:500;letter-spacing:2.2px;color:#e8c782;margin-top:10px;padding-top:8px;border-top:1px solid rgba(212,170,90,.32)}
+@media(max-width:1000px){.clock{gap:22px;--digit-w:36px;--digit-h:64px;--digit-font:50px}.clock-unit{flex-basis:124px;padding:18px 12px 12px;border-radius:62px 62px 12px 12px}.clock-unit:not(:last-child):after{right:-16px;font-size:11px}.clock-shell{padding:60px 12px 56px}.clock-floral{width:min(540px,88%);height:70px}.floral-top{top:-12px}.floral-bottom{top:auto;bottom:-12px}}
+@media(max-width:700px){.clock{gap:14px;--digit-w:28px;--digit-h:52px;--digit-font:40px}.clock-unit{flex-basis:96px;padding:14px 8px 10px;border-radius:48px 48px 10px 10px;outline-offset:-4px}.clock-unit:not(:last-child):after{right:-11px;font-size:9px}.clock .clock-label{font-size:7.5px;letter-spacing:1.5px;margin-top:7px;padding-top:6px}.clock-shell{padding:50px 6px 46px;margin:38px auto 24px}.clock-floral{width:min(440px,90%);height:58px}.floral-top{top:-10px}.floral-bottom{top:auto;bottom:-10px}}
+@media(max-width:600px){.countdown{padding:56px 10px 62px}.countdown h2{font-size:clamp(32px,8.2vw,44px);max-width:none}.clock{gap:10px;--digit-w:clamp(19px,5.4vw,25px);--digit-h:44px;--digit-font:clamp(28px,7.6vw,35px)}.clock-unit{flex:1 1 0;max-width:82px;padding:12px 4px 9px;border-radius:42px 42px 10px 10px;outline-offset:-4px}.clock-unit:not(:last-child):after{right:-9px;font-size:8px}.clock-digits{gap:1px}.clock .clock-label{font-size:7px;letter-spacing:.9px;margin-top:6px;padding-top:5px}.clock-shell{padding:44px 2px 42px;margin:28px auto 18px}.clock-floral{width:92%;height:48px}.floral-top{top:-8px}.floral-bottom{top:auto;bottom:-8px}}
