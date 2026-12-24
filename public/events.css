@@ -15,6 +15,10 @@
 
 /* Per-card visual contrast and safe reading areas matched to each video/artwork */
 .event.redesigned.ban-haldat{background-color:#f6ebd5}
+.event.redesigned.ban-haldat .event-copy{top:7.5%;left:10%;right:10%;text-shadow:0 1px 10px rgba(252,244,228,.95)}
+.event.redesigned.ban-haldat h3{font-size:9.2cqw;margin-bottom:1cqw}
+.event.redesigned.ban-haldat .event-date,.event.redesigned.ban-haldat .event-time{font-size:4.5cqw}
+.event.redesigned.ban-haldat .event-meta,.event.redesigned.ban-haldat .event-venue{font-size:3.8cqw}
 
 .event.redesigned.haldi .event-copy{top:16%;left:15%;right:15%;text-shadow:0 1px 12px rgba(251,243,224,.95),0 0 3px rgba(251,243,224,.98)}
 
