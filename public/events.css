@@ -1,75 +1,60 @@
-/* Nine Rajasthani wedding celebrations with live video/image artwork and safe reading zones. */
+/* Nine Rajasthani wedding celebrations matched to Ban Haldat typography and safe reading zones. */
 .celebrations .event-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:36px;width:100%;max-width:1040px;margin:0 auto}
-.celebrations .event.redesigned,.celebrations .event.redesigned:last-child{grid-column:auto;grid-row:auto;flex:0 0 calc(50% - 18px);width:calc(50% - 18px);max-width:500px;aspect-ratio:9/16;min-height:0;padding:0;margin:0;position:relative;container-type:inline-size;border-radius:10px;border:1px solid #c49a5070;outline:none;box-shadow:0 12px 32px #39101424;overflow:hidden;background-color:#f4e6cb;color:#5c161c}
+.celebrations .event.redesigned,.celebrations .event.redesigned:last-child{grid-column:auto;grid-row:auto;flex:0 0 calc(50% - 18px);width:calc(50% - 18px);max-width:500px;aspect-ratio:9/16;min-height:0;padding:0;margin:0;position:relative;container-type:inline-size;border-radius:10px;border:1px solid #c49a5070;outline:none;box-shadow:0 12px 32px #39101424;overflow:hidden;background-color:#f4e6cb;color:#8e2934}
 .event.redesigned:before,.event.redesigned:after{display:none}
 .event-media{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;z-index:0}
-.event.redesigned .event-copy{position:absolute;z-index:2;left:15%;right:15%;top:16%;bottom:auto;padding:0;text-align:center}
+.event.redesigned .event-copy{position:absolute;z-index:2;left:12%;right:12%;top:15%;bottom:auto;padding:0;text-align:center;font-family:'Lora','EB Garamond',Georgia,serif;font-style:normal}
 .event.redesigned .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
-.event.redesigned h3{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;font-size:9cqw;line-height:1.1;letter-spacing:-.01em;color:inherit;margin:0 0 2cqw;text-wrap:balance}
-.event.redesigned .event-date{font-family:'DM Sans',sans-serif;font-size:2.6cqw;font-weight:500;letter-spacing:.12em;line-height:1.5;margin:0 0 2.8cqw;text-transform:uppercase;color:inherit;opacity:.92}
-.event.redesigned .event-description p{font-family:'EB Garamond',Georgia,serif;font-size:4.2cqw;font-style:italic;line-height:1.34;margin:0 0 2.4cqw;color:inherit}
-.event.redesigned .event-program{margin:2cqw 0 2cqw;padding:0}
-.event.redesigned .event-program>div{display:flex;justify-content:center;align-items:baseline;gap:2.2cqw;margin:0 0 1cqw}
-.event.redesigned .event-program dt{font-family:'EB Garamond',Georgia,serif;font-size:3.8cqw;line-height:1.3;font-weight:400}
-.event.redesigned .event-program dd{font-family:'EB Garamond',Georgia,serif;font-size:4.3cqw;line-height:1.3;font-weight:600;margin:0;font-variant-numeric:lining-nums}
-.event.redesigned .event-venue{font-family:'EB Garamond',Georgia,serif;font-size:3.9cqw;line-height:1.35;margin:1.5cqw auto 0;text-wrap:balance}
+.event.redesigned h3{font-family:'Lora','EB Garamond',Georgia,serif;font-style:normal;font-weight:500;font-size:10.2cqw;line-height:1.12;letter-spacing:0;color:#922b36;margin:0 0 1.4cqw;text-wrap:balance}
+.event.redesigned .event-date{font-family:'Lora','EB Garamond',Georgia,serif;font-style:normal;font-weight:500;font-size:5cqw;letter-spacing:0;line-height:1.3;margin:0 0 .8cqw;text-transform:none;color:#8c2833}
+.event.redesigned .event-time{font-family:'Lora','EB Garamond',Georgia,serif;font-style:normal;font-weight:500;font-size:4.8cqw;line-height:1.3;margin:0 0 1.4cqw;color:#8c2833}
+.event.redesigned .event-meta,.event.redesigned .event-venue{font-family:'Lora','EB Garamond',Georgia,serif;font-style:normal;font-weight:500;font-size:4.1cqw;line-height:1.35;margin:0 0 .8cqw;color:#4d683b;text-wrap:balance}
+.event.redesigned .event-meta .meta-val{color:#8c2833}
+.event.redesigned .event-venue{margin-bottom:0}
 
 /* Per-card visual contrast and safe reading areas matched to each video/artwork */
 .event.redesigned.ban-haldat{background-color:#f6ebd5}
 
-.event.redesigned.haldi{color:#5c161c}
-.event.redesigned.haldi .event-copy{top:16%;left:17%;right:17%;text-shadow:0 1px 12px rgba(251,243,224,.95),0 0 3px rgba(251,243,224,.98)}
+.event.redesigned.haldi .event-copy{top:16%;left:15%;right:15%;text-shadow:0 1px 12px rgba(251,243,224,.95),0 0 3px rgba(251,243,224,.98)}
 
-.event.redesigned.sangeet{background-color:#0e1730;color:#fff0ce}
-.event.redesigned.sangeet .event-copy{top:18.5%;left:10%;right:10%;text-shadow:0 2px 12px rgba(7,12,28,.95)}
-.event.redesigned.sangeet h3{font-size:8cqw;margin-bottom:1cqw}
-.event.redesigned.sangeet .event-date{font-size:2.35cqw;margin-bottom:1.2cqw}
-.event.redesigned.sangeet .event-program{margin:.8cqw 0}
-.event.redesigned.sangeet .event-program>div{margin-bottom:.6cqw}
-.event.redesigned.sangeet .event-program dt{font-size:3.5cqw}
-.event.redesigned.sangeet .event-program dd{font-size:3.9cqw}
-.event.redesigned.sangeet .event-venue{font-size:3.6cqw;margin-top:.8cqw}
+.event.redesigned.sangeet{background-color:#08122b;color:#fff0ce}
+.event.redesigned.sangeet .event-copy{top:17.5%;left:10%;right:10%;text-shadow:0 2px 12px rgba(5,10,26,.96)}
+.event.redesigned.sangeet h3{color:#fff0ce;font-size:8.4cqw;margin-bottom:.8cqw}
+.event.redesigned.sangeet .event-date{color:#ffe6b8;font-size:4.2cqw;margin-bottom:.4cqw}
+.event.redesigned.sangeet .event-time{color:#ffe6b8;font-size:4.1cqw;margin-bottom:.7cqw}
+.event.redesigned.sangeet .event-meta,.event.redesigned.sangeet .event-venue{color:#e6c478;font-size:3.6cqw;margin-bottom:.5cqw}
+.event.redesigned.sangeet .event-meta .meta-val{color:#fff3d9}
 
-.event.redesigned.mehandi{color:#5c161c}
-.event.redesigned.mehandi .event-copy{top:8.5%;left:14%;right:14%;text-shadow:0 1px 10px rgba(253,235,238,.95)}
-.event.redesigned.mehandi h3{font-size:8.4cqw;margin-bottom:1cqw}
-.event.redesigned.mehandi .event-date{font-size:2.35cqw;margin-bottom:1.2cqw}
-.event.redesigned.mehandi .event-program{margin:.8cqw 0}
-.event.redesigned.mehandi .event-program>div{margin-bottom:.6cqw}
-.event.redesigned.mehandi .event-program dt{font-size:3.5cqw}
-.event.redesigned.mehandi .event-program dd{font-size:3.9cqw}
-.event.redesigned.mehandi .event-venue{font-size:3.6cqw;margin-top:.8cqw}
+.event.redesigned.mehandi .event-copy{top:8.5%;left:12%;right:12%;text-shadow:0 1px 10px rgba(253,235,238,.95)}
+.event.redesigned.mehandi h3{font-size:9.2cqw;margin-bottom:1cqw}
+.event.redesigned.mehandi .event-date,.event.redesigned.mehandi .event-time{font-size:4.5cqw}
+.event.redesigned.mehandi .event-meta,.event.redesigned.mehandi .event-venue{font-size:3.8cqw}
 
-.event.redesigned.chaak{color:#4b1318}
-.event.redesigned.chaak .event-copy{top:9.5%;left:10%;right:10%;text-shadow:0 1px 14px rgba(235,244,255,.96),0 0 4px rgba(255,255,255,.92)}
-.event.redesigned.chaak h3{font-size:8cqw;margin-bottom:1cqw}
-.event.redesigned.chaak .event-date{font-size:2.35cqw;margin-bottom:1.2cqw}
-.event.redesigned.chaak .event-program{margin:.8cqw 0}
-.event.redesigned.chaak .event-program>div{margin-bottom:.6cqw}
-.event.redesigned.chaak .event-program dt{font-size:3.5cqw}
-.event.redesigned.chaak .event-program dd{font-size:3.9cqw}
-.event.redesigned.chaak .event-venue{font-size:3.6cqw;margin-top:.8cqw}
+.event.redesigned.chaak .event-copy{top:9%;left:10%;right:10%;text-shadow:0 1px 14px rgba(235,244,255,.96),0 0 4px rgba(255,255,255,.92)}
+.event.redesigned.chaak h3{font-size:8.4cqw;margin-bottom:.7cqw}
+.event.redesigned.chaak .event-date{font-size:4.1cqw;margin-bottom:.4cqw}
+.event.redesigned.chaak .event-time{font-size:4cqw;margin-bottom:.6cqw}
+.event.redesigned.chaak .event-meta,.event.redesigned.chaak .event-venue{font-size:3.5cqw;margin-bottom:.4cqw}
 
-.event.redesigned.mayra{color:#5c161c}
-.event.redesigned.mayra .event-copy{top:19.5%;left:19%;right:19%;text-shadow:0 1px 12px rgba(246,238,248,.96),0 0 4px rgba(255,255,255,.9)}
-.event.redesigned.mayra .event-program dt{font-size:3.5cqw}
-.event.redesigned.mayra .event-program dd{font-size:3.9cqw}
+.event.redesigned.mayra .event-copy{top:19%;left:17%;right:17%;text-shadow:0 1px 12px rgba(246,238,248,.96),0 0 4px rgba(255,255,255,.9)}
+.event.redesigned.mayra h3{font-size:9.2cqw;margin-bottom:1cqw}
+.event.redesigned.mayra .event-date,.event.redesigned.mayra .event-time{font-size:4.4cqw}
+.event.redesigned.mayra .event-meta,.event.redesigned.mayra .event-venue{font-size:3.7cqw}
 
-.event.redesigned.barat-welcome{color:#5c161c}
-.event.redesigned.barat-welcome .event-copy{top:7%;left:11%;right:11%;text-shadow:0 1px 12px rgba(252,243,234,.92)}
-.event.redesigned.barat-welcome h3{font-size:8.2cqw}
+.event.redesigned.barat-welcome .event-copy{top:7%;left:10%;right:10%;text-shadow:0 1px 12px rgba(252,243,234,.92)}
+.event.redesigned.barat-welcome h3{font-size:9.2cqw}
 
 .event.redesigned.phere{background-color:#2c080c;color:#fff0ce}
-.event.redesigned.phere:after{display:block;content:'';position:absolute;left:0;right:0;bottom:0;height:20%;background:linear-gradient(to top,rgba(36,6,9,.92) 0%,rgba(36,6,9,.68) 60%,transparent 100%);pointer-events:none;z-index:1}
-.event.redesigned.phere .event-copy{top:16.5%;bottom:2.8%;left:12%;right:12%;display:flex;flex-direction:column;justify-content:space-between;text-shadow:0 2px 12px rgba(24,4,6,.96),0 0 6px rgba(24,4,6,.8)}
-.event.redesigned.phere h3{font-size:8cqw;margin-bottom:.6cqw}
-.event.redesigned.phere .event-date{font-size:2.4cqw;margin-bottom:0}
-.event.redesigned.phere .phere-bottom .event-program{margin:0 0 .8cqw}
-.event.redesigned.phere .phere-bottom .event-venue{margin-top:0}
+.event.redesigned.phere:after{display:block;content:'';position:absolute;left:0;right:0;bottom:0;height:20%;background:linear-gradient(to top,rgba(36,6,9,.94) 0%,rgba(36,6,9,.72) 62%,transparent 100%);pointer-events:none;z-index:1}
+.event.redesigned.phere .event-copy{top:15.5%;bottom:2.8%;left:12%;right:12%;display:flex;flex-direction:column;justify-content:space-between;text-shadow:0 2px 12px rgba(24,4,6,.96),0 0 6px rgba(24,4,6,.85)}
+.event.redesigned.phere h3{color:#fff0ce;font-size:8.8cqw;margin-bottom:.6cqw}
+.event.redesigned.phere .event-date{color:#ffe6b8;font-size:4.2cqw;margin-bottom:0}
+.event.redesigned.phere .phere-bottom .event-meta,.event.redesigned.phere .phere-bottom .event-venue{color:#e6c478;font-size:3.7cqw;margin-bottom:.4cqw}
+.event.redesigned.phere .phere-bottom .event-meta .meta-val{color:#fff3d9}
+.event.redesigned.phere .phere-bottom .event-venue{margin-bottom:0}
 
-.event.redesigned.vidai{color:#5c161c}
-.event.redesigned.vidai .event-copy{top:13.5%;left:16%;right:16%;text-shadow:0 1px 12px rgba(253,239,212,.92)}
+.event.redesigned.vidai .event-copy{top:13.5%;left:15%;right:15%;text-shadow:0 1px 12px rgba(253,239,212,.92)}
 
 @media(max-width:700px){
   .celebrations{padding-left:16px;padding-right:16px}
