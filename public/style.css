@@ -233,26 +233,32 @@ footer{background:linear-gradient(to bottom,transparent 0,#a86f5c3d 42px,#7e3836
 @media(min-width:980px){body:before{content:'';position:fixed;inset:0 12px;pointer-events:none;z-index:19;border-left:1px solid #b5843c55;border-right:1px solid #b5843c55;box-shadow:inset 4px 0 0 #f8e7c440,inset -4px 0 0 #f8e7c440}}
 @media(max-width:600px){.section.invitation{padding:60px 14px}.celebrations{padding-top:68px;padding-bottom:68px}}
 
-/* Rajasthani Jal Mahal lake palace background (assets/heritage.png) for gate & hero. */
-.gate{display:grid;place-items:start center;padding:clamp(36px,7vh,88px) 24px 40px;background:#eee2ca url('assets/heritage.png') center bottom/cover no-repeat}
-.gate:before,.gate:after,.hero:after{display:none;content:none}
+/* Peacock archway on opening Gate (#gate) + Jal Mahal lake palace on Hero (.hero). */
+.gate{display:flex;align-items:center;justify-content:center;padding:clamp(190px,31vh,290px) 20px clamp(135px,22vh,210px);background:#2b130d}
+.gate:after{display:block;content:'';position:absolute;inset:-24px;background:url('assets/gate-arch.jpg') center/cover no-repeat;filter:blur(26px) brightness(.66) saturate(1.1);z-index:0;pointer-events:none}
+.gate:before{display:block;content:'';position:absolute;inset:0;background:url('assets/gate-arch.jpg') center/auto 100% no-repeat;mask-image:linear-gradient(to right,transparent 0%,#000 10%,#000 90%,transparent 100%);-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 10%,#000 90%,transparent 100%);z-index:1;pointer-events:none}
+.gate-inner{max-width:min(440px,76vw);position:relative;z-index:2}
+.gate .eyebrow{color:#5e221d;font-size:9px;letter-spacing:2.4px;margin-bottom:14px}
+.gate h2{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;letter-spacing:-.01em;line-height:1.06;font-size:clamp(34px,3.8vw,52px);margin:0 0 14px;color:#5e1d1c}
+.gate h2 span{background:none;-webkit-text-fill-color:#5e1d1c;color:#5e1d1c;filter:none;text-shadow:0 1px 0 rgba(255,244,224,.75);padding:0 .1em}
+.gate h2 i{font-size:.46em;margin:6px 0 8px;color:#9c6f34}
+.gate p{font-size:clamp(19px,1.9vw,23px);color:#4f2920;margin:0 0 18px}
+
+.hero:after{display:none;content:none}
 .hero{height:100svh;min-height:760px;max-height:1080px;background:linear-gradient(to bottom,#f2dec0 0%,#efd5aa 60%,transparent 100%);display:block;padding:0}
 .hero:before{inset:0;background:url('assets/heritage.png') center bottom/cover no-repeat;z-index:1;mask-image:linear-gradient(to bottom,#000 0%,#000 72%,rgba(0,0,0,.9) 82%,rgba(0,0,0,.45) 92%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 72%,rgba(0,0,0,.9) 82%,rgba(0,0,0,.45) 92%,transparent 100%);mask-composite:add;-webkit-mask-composite:source-over}
 .hero-copy{padding-top:clamp(46px,7.5vh,92px);max-width:min(680px,90vw);margin:0 auto;position:relative;z-index:2}
-.gate-inner{max-width:min(640px,92vw);position:relative;z-index:2}
-.gate .eyebrow,.hero .eyebrow{color:#5e221d;font-size:9px;letter-spacing:2.6px;margin-bottom:16px}
-.gate h2,.hero h1{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;letter-spacing:-.01em;line-height:1.06;color:#c4122b}
-.gate h2 span,.hero h1 span{background:linear-gradient(135deg,#9b0a1d 0%,#e31b37 42%,#bf0f27 72%,#ef354b 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 1px 1px rgba(255,244,224,.8));padding:0 .12em}
-.gate h2{font-size:clamp(42px,6.2vw,76px);margin:0 0 18px}
-.hero h1{font-size:clamp(46px,6.8vw,84px);margin:0 0 18px}
-.gate h2 i,.hero h1 i{font-size:.42em;margin:8px 0 10px;color:#b88226}
-.gate p,.hero p{font-size:clamp(20px,2vw,24px);color:#4f2920;margin:0 0 20px}
+.hero .eyebrow{color:#5b2820;font-size:9px;letter-spacing:2.6px;margin-bottom:16px}
+.hero h1{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;letter-spacing:-.01em;line-height:1.06;font-size:clamp(46px,6.8vw,84px);margin:0 0 18px;color:#61231f}
+.hero h1 span{background:linear-gradient(135deg,#541c19 0%,#7d3129 50%,#5a1f1b 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 1px 1px rgba(255,246,228,.85));padding:0 .12em}
+.hero h1 i{font-size:.42em;margin:8px 0 10px;color:#8f6435}
+.hero p{font-size:clamp(20px,2vw,24px);color:#4f2920;margin:0 0 20px}
 .hero .text-link{color:#5a191f;font-size:9.5px;padding:7px 0}
 .hero-note{bottom:18px;z-index:2;color:#3d241b;font-size:16px;text-shadow:0 1px 8px rgba(247,232,203,.92)}
-@media(min-width:1550px){.hero:before,.gate{background-size:100% 100%}}
-@media(max-width:900px){.hero{min-height:720px;height:100svh}.hero:before,.gate{background-size:auto 100%}}
-@media(max-width:700px){.gate{padding:clamp(36px,7vh,72px) 18px 36px}.hero{min-height:700px;max-height:none;height:100svh;padding:0}.hero-copy{padding-top:clamp(42px,6.5vh,70px);max-width:90vw}.gate-inner{max-width:90vw}.gate h2{font-size:clamp(40px,10.5vw,62px)}.hero h1{font-size:clamp(42px,11vw,66px)}.hero-note{font-size:14px;bottom:14px}}
-@media(max-height:650px){.gate{padding-top:24px;padding-bottom:30px}.gate h2{font-size:44px}}
+@media(min-width:1550px){.hero:before{background-size:100% 100%}}
+@media(max-width:900px){.hero{min-height:720px;height:100svh}.hero:before,.gate:before{background-size:auto 100%}}
+@media(max-width:700px){.gate{padding:clamp(175px,29vh,250px) 18px clamp(140px,22vh,200px)}.gate:before{background-size:cover;mask-image:none;-webkit-mask-image:none}.gate:after{display:none}.gate-inner{max-width:74vw}.gate h2{font-size:clamp(34px,9.2vw,52px)}.hero{min-height:700px;max-height:none;height:100svh;padding:0}.hero-copy{padding-top:clamp(42px,6.5vh,70px);max-width:90vw}.hero h1{font-size:clamp(42px,11vw,66px)}.hero-note{font-size:14px;bottom:14px}}
+@media(max-height:650px){.gate{padding-top:160px;padding-bottom:120px}.gate h2{font-size:38px}}
 
 /* Unified romantic Playfair Display italic serif headings across all sections. */
 .section-heading h2,.reveal h2,.wishes h2,.families h2,.hosts h2{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-style:italic;letter-spacing:-.01em;line-height:1.15;font-size:clamp(36px,4.4vw,56px)}
