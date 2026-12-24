@@ -260,14 +260,26 @@ footer{background:linear-gradient(to bottom,transparent 0,#a86f5c3d 42px,#7e3836
 @media(max-height:650px){.gate{padding-top:24px;padding-bottom:30px}.gate h2{font-size:44px}}
 
 /* Unified romantic Playfair Display italic serif headings across all sections. */
-.section-heading h2,.reveal h2,.wishes h2,.families h2,.hosts h2{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-style:italic;letter-spacing:-.01em;line-height:1.15;font-size:clamp(36px,4.4vw,56px)}
+.section-heading h2,.reveal h2,.wishes h2,.families h2,.venues h2,.hosts h2{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-style:italic;letter-spacing:-.01em;line-height:1.15;font-size:clamp(36px,4.4vw,56px)}
 footer h2{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-style:italic;letter-spacing:-.01em;line-height:1.18;font-size:clamp(38px,4.6vw,60px)}
 .families .family-card h3{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(28px,3vw,38px);line-height:1.15;letter-spacing:-.005em}
 .families .family-union{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:34px}
 .hidden-date em,#saved-wishes .guest-wish cite{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:24px}
-@media(max-width:600px){.section-heading h2,.reveal h2,.wishes h2,.families h2,.hosts h2{font-size:clamp(32px,8.2vw,44px)}footer h2{font-size:clamp(34px,8.6vw,48px)}.hidden-date em{font-size:20px}#saved-wishes .guest-wish cite{font-size:22px}}
+@media(max-width:600px){.section-heading h2,.reveal h2,.wishes h2,.families h2,.venues h2,.hosts h2{font-size:clamp(32px,8.2vw,44px)}footer h2{font-size:clamp(34px,8.6vw,48px)}.hidden-date em{font-size:20px}#saved-wishes .guest-wish cite{font-size:22px}}
 
-/* Host section between Two Families and Little Wishes. */
+/* Venue section between Two Families and Host. */
+.venues{padding:45px 6% 40px;background:transparent}
+.venues>.eyebrow{color:#7a2329;margin-bottom:12px}
+.venues h2{color:#5e171e;margin-bottom:32px;text-shadow:0 1px 0 rgba(255,248,232,.7)}
+.venues-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;max-width:920px;margin:0 auto}
+.venue-card{padding:34px 28px;border-radius:12px;border:1.5px solid #6b1b22;outline:1px solid #c99e52;outline-offset:-8px;background:radial-gradient(ellipse at top,#fcf5e6 0%,#f4e4c5 70%,#ead4ad 100%);box-shadow:0 16px 38px rgba(72,18,22,.16),inset 0 0 24px rgba(168,122,56,.14);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+.venue-card .eyebrow{color:#8c5e24;font-size:9px;letter-spacing:2.4px;margin-bottom:2px}
+.venue-card h3{font-family:'EB Garamond',Georgia,serif;font-weight:700;font-size:25px;line-height:1.35;letter-spacing:0;color:#5e171e;margin:0 0 8px}
+.venue-btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 22px;border-radius:999px;background:#6b1b22;color:#f8ebd0;border:1px solid #c99e52;font-family:'DM Sans',sans-serif;font-size:9.5px;font-weight:500;letter-spacing:1.8px;text-transform:uppercase;box-shadow:0 6px 16px rgba(72,16,22,.2);transition:background .2s,transform .2s}
+.venue-btn:hover{background:#521218;transform:translateY(-1px)}
+@media(max-width:720px){.venues{padding:36px 18px 30px}.venues-grid{grid-template-columns:1fr;gap:18px;max-width:540px}.venue-card{padding:28px 22px}.venue-card h3{font-size:22px}}
+
+/* Host section between Venue and Little Wishes. */
 .hosts{padding:60px 6% 50px;background:transparent}
 .hosts>.eyebrow{color:#7a2329;margin-bottom:12px}
 .hosts h2{color:#5e171e;margin-bottom:32px;text-shadow:0 1px 0 rgba(255,248,232,.7)}
