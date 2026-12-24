@@ -4,8 +4,8 @@ const path = require('node:path');
 const crypto = require('node:crypto');
 
 const PORT = Number(process.env.PORT || 3000);
-const ROOT_DIR = __dirname;
-const WISHES_FILE = path.join(ROOT_DIR, 'data', 'wishes.json');
+const PUBLIC_DIR = path.resolve(__dirname, '..', 'public');
+const WISHES_FILE = path.resolve(__dirname, '..', 'data', 'wishes.json');
 
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
@@ -93,23 +93,11 @@ function handleApiWishes(req, res) {
 
 function serveStatic(req, res, pathname) {
   const relPath = pathname === '/' ? 'index.html' : pathname.replace(/^\/+/, '');
-  const fullPath = path.resolve(ROOT_DIR, relPath);
+  const fullPath = path.resolve(PUBLIC_DIR, relPath);
 
-  if (fullPath !== ROOT_DIR && !fullPath.startsWith(ROOT_DIR + path.sep)) {
+  if (fullPath !== PUBLIC_DIR && !fullPath.startsWith(PUBLIC_DIR + path.sep)) {
     res.writeHead(403);
     res.end('Forbidden');
-    return;
-  }
-
-  // Do not expose server source or local wishes storage as static web routes.
-  if (
-    relPath === 'server.js' ||
-    relPath === 'package.json' ||
-    relPath.startsWith('data' + path.sep) ||
-    relPath.startsWith('data/')
-  ) {
-    res.writeHead(404);
-    res.end('Not found');
     return;
   }
 
