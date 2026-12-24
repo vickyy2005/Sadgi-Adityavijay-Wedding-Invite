@@ -6,7 +6,7 @@
 .event.redesigned .event-copy{position:absolute;z-index:2;left:15%;right:15%;top:16%;bottom:auto;padding:0;text-align:center}
 .event.redesigned .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
-.event.redesigned h3{font-family:'Bodoni Moda',Georgia,serif;font-weight:600;font-size:9cqw;line-height:1.1;letter-spacing:-.015em;color:inherit;margin:0 0 2cqw;text-wrap:balance}
+.event.redesigned h3{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;font-size:9cqw;line-height:1.1;letter-spacing:-.01em;color:inherit;margin:0 0 2cqw;text-wrap:balance}
 .event.redesigned .event-date{font-family:'DM Sans',sans-serif;font-size:2.6cqw;font-weight:500;letter-spacing:.12em;line-height:1.5;margin:0 0 2.8cqw;text-transform:uppercase;color:inherit;opacity:.92}
 .event.redesigned .event-description p{font-family:'EB Garamond',Georgia,serif;font-size:4.2cqw;font-style:italic;line-height:1.34;margin:0 0 2.4cqw;color:inherit}
 .event.redesigned .event-program{margin:2cqw 0 2cqw;padding:0}

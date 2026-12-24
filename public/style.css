@@ -198,7 +198,7 @@ footer{background:linear-gradient(to bottom,transparent 0,#a86f5c3d 42px,#7e3836
 .royal-card-copy h2{font-size:5.6cqw;line-height:1.12;color:#5c161c;margin:0 0 1cqw;letter-spacing:-.02em}
 .royal-card-copy .card-lead{font-style:italic;font-size:3.3cqw;line-height:1.35;color:#5a332d;margin:0}
 .royal-card-copy .couple{margin:2cqw 0 1.8cqw;gap:1.4cqw}
-.royal-card-copy .couple h3{font-family:'Bodoni Moda',Georgia,serif;font-weight:600;color:#68181f;font-size:8.6cqw;line-height:1.15;letter-spacing:.01em;margin:0}
+.royal-card-copy .couple h3{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;color:#68181f;font-size:8.6cqw;line-height:1.15;letter-spacing:.005em;margin:0}
 .royal-card-copy .couple .lineage{font-family:'EB Garamond',Georgia,serif;font-weight:700;font-size:3.4cqw;line-height:1.42;letter-spacing:.005em;color:#431917;margin:1.2cqw auto 0;max-width:78cqw}
 .royal-card-copy .couple>i{color:#a97f38;font-size:4.5cqw;display:inline-flex;align-items:center;gap:2.6cqw;margin:.4cqw 0}
 .royal-card-copy .couple>i:before,.royal-card-copy .couple>i:after{content:'';width:6cqw;height:1px;background:#c49a50}
@@ -243,7 +243,7 @@ footer{background:linear-gradient(to bottom,transparent 0,#a86f5c3d 42px,#7e3836
 .hero-copy{padding-top:0;max-width:min(440px,76vw);position:relative;z-index:2}
 .gate-inner{max-width:min(440px,76vw);position:relative;z-index:2}
 .gate .eyebrow,.hero .eyebrow{color:#5e221d;font-size:9px;letter-spacing:2.4px;margin-bottom:14px}
-.gate h2,.hero h1{font-family:'Bodoni Moda',Georgia,serif;font-style:normal;font-weight:600;letter-spacing:-.015em;line-height:1.04;color:#5a191f;text-shadow:0 1px 0 rgba(255,244,224,.65)}
+.gate h2,.hero h1{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;letter-spacing:-.01em;line-height:1.06;color:#5a191f;text-shadow:0 1px 0 rgba(255,244,224,.65)}
 .gate h2{font-size:clamp(34px,3.8vw,52px);margin:0 0 14px}
 .hero h1{font-size:clamp(36px,4.1vw,56px);margin:0 0 14px}
 .gate h2 i,.hero h1 i{font-size:.46em;margin:6px 0 8px;color:#8c6334}
@@ -255,10 +255,10 @@ footer{background:linear-gradient(to bottom,transparent 0,#a86f5c3d 42px,#7e3836
 @media(max-width:700px){.gate{padding:clamp(175px,29vh,250px) 18px clamp(140px,22vh,200px)}.hero{min-height:660px;max-height:none;height:100svh;padding:clamp(170px,27vh,240px) 18px clamp(145px,22vh,205px)}.gate:before,.hero:before{background-size:cover;mask-image:linear-gradient(to bottom,#000 0%,#000 88%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 88%,transparent 100%)}.gate:after,.hero:after{display:none}.gate h2{font-size:clamp(34px,9.2vw,52px)}.hero h1{font-size:clamp(36px,9.6vw,54px)}.gate-inner,.hero-copy{max-width:74vw}.hero-note{font-size:14px;bottom:14px}}
 @media(max-height:650px){.gate{padding-top:160px;padding-bottom:120px}.gate h2{font-size:38px}}
 
-/* Unified royal Bodoni Moda serif headings across all sections, replacing Pinyon Script. */
-.section-heading h2,.reveal h2,.wishes h2,.families h2{font-family:'Bodoni Moda',Georgia,serif;font-weight:500;font-style:normal;letter-spacing:-.015em;line-height:1.15;font-size:clamp(36px,4.4vw,56px)}
-footer h2{font-family:'Bodoni Moda',Georgia,serif;font-weight:500;font-style:normal;letter-spacing:-.015em;line-height:1.18;font-size:clamp(38px,4.6vw,60px)}
-.families .family-card h3{font-family:'Bodoni Moda',Georgia,serif;font-weight:600;font-size:clamp(28px,3vw,38px);line-height:1.15;letter-spacing:-.01em}
-.families .family-union{font-family:'Bodoni Moda',Georgia,serif;font-style:italic;font-size:34px}
-.hidden-date em,#saved-wishes .guest-wish cite{font-family:'Bodoni Moda',Georgia,serif;font-style:italic;font-size:24px}
+/* Unified romantic Playfair Display italic serif headings across all sections. */
+.section-heading h2,.reveal h2,.wishes h2,.families h2{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-style:italic;letter-spacing:-.01em;line-height:1.15;font-size:clamp(36px,4.4vw,56px)}
+footer h2{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-style:italic;letter-spacing:-.01em;line-height:1.18;font-size:clamp(38px,4.6vw,60px)}
+.families .family-card h3{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(28px,3vw,38px);line-height:1.15;letter-spacing:-.005em}
+.families .family-union{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:34px}
+.hidden-date em,#saved-wishes .guest-wish cite{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:24px}
 @media(max-width:600px){.section-heading h2,.reveal h2,.wishes h2,.families h2{font-size:clamp(32px,8.2vw,44px)}footer h2{font-size:clamp(34px,8.6vw,48px)}.hidden-date em{font-size:20px}#saved-wishes .guest-wish cite{font-size:22px}}

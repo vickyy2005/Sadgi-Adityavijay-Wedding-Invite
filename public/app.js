@@ -14,7 +14,7 @@ function drawScratchCover(){
   ctx.clearRect(0,0,1000,500);ctx.globalCompositeOperation='source-over';
   if(cover.complete&&cover.naturalWidth){ctx.drawImage(cover,0,0,1000,500);paperReady=true}
   else{ctx.fillStyle='#64272d';ctx.fillRect(0,0,1000,500)}
-  ctx.textAlign='center';ctx.fillStyle='#efdbb4';ctx.font='italic 500 44px "Bodoni Moda", Georgia, serif';ctx.fillText('A little secret awaits',520,220);
+  ctx.textAlign='center';ctx.fillStyle='#efdbb4';ctx.font='italic 600 44px "Playfair Display", Georgia, serif';ctx.fillText('A little secret awaits',520,220);
   ctx.font='500 17px "DM Sans", sans-serif';ctx.letterSpacing='3px';ctx.fillText('SCRATCH TO REVEAL',520,285);ctx.letterSpacing='0px';
   ctx.strokeStyle='#d7b988';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(390,322);ctx.lineTo(650,322);ctx.stroke();
   const pixels=ctx.getImageData(0,0,1000,500).data;initialAlpha=0;for(let i=3;i<pixels.length;i+=64)initialAlpha+=pixels[i];
