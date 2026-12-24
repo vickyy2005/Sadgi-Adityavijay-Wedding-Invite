@@ -1,0 +1,12 @@
+{
+  "name": "arshdeep-dilmeet-invitation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local clone of the Arshdeep & Dilmeet wedding invitation site",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
