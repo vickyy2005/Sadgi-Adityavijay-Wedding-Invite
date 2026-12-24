@@ -184,9 +184,11 @@ footer{background:linear-gradient(to bottom,transparent 0,#a86f5c3d 42px,#7e3836
 .wish-navigation button{width:44px;height:44px;border:0;background:transparent;color:#783c38;font:25px 'EB Garamond',serif;cursor:pointer}.wish-navigation button:disabled{opacity:.3;cursor:default}.wish-navigation button:focus-visible{outline:1px solid #783c38;outline-offset:2px}.wishes-empty{font-style:italic;color:#806d50}.button:disabled{opacity:.65;cursor:wait}
 @media(max-width:480px){#saved-wishes{padding:0 10px;margin-top:38px}#saved-wishes .guest-wish{padding:22px 23px;min-height:260px}#saved-wishes .guest-wish p{font-size:19px}#saved-wishes .guest-wish cite{font-size:29px}}
 
-/* Royal Rajasthani wedding card using the custom maroon & cream arch artwork. */
+/* Royal Rajasthani wedding card using the custom floral Ganesha invitation card artwork. */
 .section.invitation{padding:70px 24px;background:transparent}
-.royal-card{position:relative;max-width:620px;width:100%;margin:0 auto;aspect-ratio:941 / 1671;container-type:inline-size;background:url('assets/invitation-card.jpg') center / 100% 100% no-repeat;border-radius:6px;box-shadow:0 20px 55px #38101433;overflow:hidden}
+.royal-card{position:relative;max-width:600px;width:100%;margin:0 auto;aspect-ratio:9 / 16;background:#fbf4ef;border-radius:10px;box-shadow:0 24px 64px rgba(18,3,5,.58),0 0 40px rgba(235,187,112,.2);overflow:hidden}
+.royal-card-img{display:block;width:100%;height:100%;object-fit:cover}
+.royal-card .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .royal-card-copy{position:absolute;top:22.2%;left:9%;right:9%;bottom:12.5%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#4a2320}
 .card-invocations{margin:0 auto 1.6cqw;color:#6b1b22}
 .card-invocations .inv-main{font-family:'EB Garamond',Georgia,serif;font-weight:600;font-style:italic;font-size:3cqw;line-height:1.3;letter-spacing:.03em;margin:0 0 .3cqw}
